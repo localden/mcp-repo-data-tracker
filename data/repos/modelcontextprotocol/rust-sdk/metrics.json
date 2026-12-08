@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-08T01:15:57.320Z",
+  "timestamp": "2026-12-08T12:53:52.770Z",
   "repository": {
     "stars": 4209,
     "forks": 755
   },
   "issues": {
-    "open_count": 49,
+    "open_count": 47,
     "closed_7d": 23,
-    "closed_30d": 41,
-    "closed_90d": 90,
-    "opened_7d": 27,
+    "closed_30d": 43,
+    "closed_90d": 92,
+    "opened_7d": 26,
     "opened_30d": 61,
     "opened_90d": 116,
     "without_response_24h": 27,
-    "without_response_7d": 17,
+    "without_response_7d": 18,
     "without_response_30d": 11,
     "issues_without_maintainer_response": [
       {
@@ -21,7 +21,7 @@
         "title": "Proposal: keyless Parallel Search MCP client example",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1332",
         "createdAt": "2026-10-09T04:01:19Z",
-        "daysWaiting": 59,
+        "daysWaiting": 60,
         "labels": [
           "T-documentation",
           "T-examples",
@@ -80,7 +80,7 @@
         "title": "Clean up sessions after legacy initialize parsing fails",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1357",
         "createdAt": "2026-10-14T07:33:16Z",
-        "daysWaiting": 54,
+        "daysWaiting": 55,
         "labels": [
           "T-transport",
           "bug",
@@ -94,7 +94,7 @@
         "title": "DCR ignores advertised token endpoint authentication methods",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1355",
         "createdAt": "2026-10-14T07:33:13Z",
-        "daysWaiting": 54,
+        "daysWaiting": 55,
         "labels": [
           "T-security",
           "bug",
@@ -108,7 +108,7 @@
         "title": "Two rmcp tests fail on Windows: connection-refused text check and `npm` spawn in test_with_js",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1364",
         "createdAt": "2026-10-15T09:26:56Z",
-        "daysWaiting": 53,
+        "daysWaiting": 54,
         "labels": [
           "T-test",
           "bug",
@@ -122,7 +122,7 @@
         "title": "Expose OAuth discovery and registration results for application-owned flows",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1371",
         "createdAt": "2026-10-16T09:00:58Z",
-        "daysWaiting": 52,
+        "daysWaiting": 53,
         "labels": [
           "T-security",
           "enhancement",
@@ -192,7 +192,7 @@
         "title": "Implement SEP-3415: Events extension",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1488",
         "createdAt": "2026-11-24T08:07:20Z",
-        "daysWaiting": 13,
+        "daysWaiting": 14,
         "labels": [
           "T-service",
           "T-transport",
@@ -221,7 +221,7 @@
         "title": "Track SEP-3371 (consistent SDK extension points): gaps on main",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1510",
         "createdAt": "2026-11-28T08:28:11Z",
-        "daysWaiting": 9,
+        "daysWaiting": 10,
         "labels": [
           "T-handler",
           "T-service",
@@ -260,6 +260,20 @@
         "commentCount": 1
       },
       {
+        "number": 1530,
+        "title": "Request timeout can hang when the cancellation notification cannot be written",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1530",
+        "createdAt": "2026-12-01T03:22:26Z",
+        "daysWaiting": 7,
+        "labels": [
+          "T-service",
+          "bug",
+          "ready for work",
+          "P1"
+        ],
+        "commentCount": 1
+      },
+      {
         "number": 1543,
         "title": "Add a coverage badge to the README",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1543",
@@ -275,16 +289,16 @@
         "commentCount": 1
       },
       {
-        "number": 1530,
-        "title": "Request timeout can hang when the cancellation notification cannot be written",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1530",
-        "createdAt": "2026-12-01T03:22:26Z",
-        "daysWaiting": 6,
+        "number": 1556,
+        "title": "test_stdio_response_concurrency fails on slow machines: one 10 s deadline for the whole batch",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1556",
+        "createdAt": "2026-12-03T10:44:27Z",
+        "daysWaiting": 5,
         "labels": [
-          "T-service",
+          "T-test",
           "bug",
           "ready for work",
-          "P1"
+          "P2"
         ],
         "commentCount": 1
       },
@@ -311,20 +325,6 @@
         "daysWaiting": 4,
         "labels": [
           "T-CI",
-          "bug",
-          "ready for work",
-          "P2"
-        ],
-        "commentCount": 1
-      },
-      {
-        "number": 1556,
-        "title": "test_stdio_response_concurrency fails on slow machines: one 10 s deadline for the whole batch",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1556",
-        "createdAt": "2026-12-03T10:44:27Z",
-        "daysWaiting": 4,
-        "labels": [
-          "T-test",
           "bug",
           "ready for work",
           "P2"
@@ -360,25 +360,11 @@
         "commentCount": 1
       },
       {
-        "number": 1584,
-        "title": "`LocalSessionWorker` closes active `GET /mcp` SSE streams on `IdleTimeout` despite `sse_keep_alive` pings, causing `404` on `retry` reconnect",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1584",
-        "createdAt": "2026-12-06T18:44:56Z",
-        "daysWaiting": 1,
-        "labels": [
-          "T-transport",
-          "bug",
-          "ready for work",
-          "P1"
-        ],
-        "commentCount": 2
-      },
-      {
         "number": 1582,
         "title": "TaskContext::request_input parks forever when called after tasks/cancel",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1582",
         "createdAt": "2026-12-06T07:34:45Z",
-        "daysWaiting": 1,
+        "daysWaiting": 2,
         "labels": [
           "T-core",
           "bug",
@@ -392,7 +378,7 @@
         "title": "RequestMetaObject extractor empties RequestContext::meta for later parameters",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1580",
         "createdAt": "2026-12-06T07:34:42Z",
-        "daysWaiting": 1,
+        "daysWaiting": 2,
         "labels": [
           "T-handler",
           "bug",
@@ -400,6 +386,20 @@
           "P1"
         ],
         "commentCount": 1
+      },
+      {
+        "number": 1584,
+        "title": "`LocalSessionWorker` closes active `GET /mcp` SSE streams on `IdleTimeout` despite `sse_keep_alive` pings, causing `404` on `retry` reconnect",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1584",
+        "createdAt": "2026-12-06T18:44:56Z",
+        "daysWaiting": 1,
+        "labels": [
+          "T-transport",
+          "bug",
+          "ready for work",
+          "P1"
+        ],
+        "commentCount": 2
       },
       {
         "number": 1592,
@@ -432,14 +432,14 @@
       }
     ],
     "by_label": {
+      "T-transport": 20,
+      "bug": 26,
+      "ready for work": 37,
+      "P1": 12,
       "T-model": 6,
-      "T-transport": 21,
       "enhancement": 20,
-      "ready for work": 39,
-      "P2": 29,
-      "T-core": 6,
-      "bug": 28,
-      "P1": 13,
+      "P2": 28,
+      "T-core": 5,
       "T-handler": 6,
       "T-service": 10,
       "T-CI": 3,
@@ -465,9 +465,9 @@
       "p95_hours": 2443.2
     },
     "close_time": {
-      "avg_days": 27.8,
-      "median_days": 9.7,
-      "p90_days": 77.3
+      "avg_days": 27.4,
+      "median_days": 9.2,
+      "p90_days": 76.9
     },
     "label_coverage_pct": 100,
     "unlabeled_count": 0,
@@ -477,13 +477,13 @@
     "reopen_rate": 0.02
   },
   "pulls": {
-    "open_count": 47,
-    "merged_7d": 40,
-    "merged_30d": 81,
-    "merged_90d": 180,
-    "opened_7d": 40,
-    "opened_30d": 96,
-    "opened_90d": 225,
+    "open_count": 49,
+    "merged_7d": 35,
+    "merged_30d": 82,
+    "merged_90d": 181,
+    "opened_7d": 41,
+    "opened_30d": 99,
+    "opened_90d": 228,
     "closed_not_merged_90d": 27,
     "draft_count": 12,
     "without_review_24h": 5,
@@ -494,7 +494,7 @@
         "title": "Add HeaderName constants for MCP HTTP headers",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1202",
         "createdAt": "2026-08-22T08:50:45Z",
-        "daysWaiting": 107,
+        "daysWaiting": 108,
         "labels": [
           "T-core",
           "T-transport",
@@ -561,7 +561,7 @@
         "title": "fix(http): validate Origin literals and cache known schemas",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1319",
         "createdAt": "2026-10-04T08:17:11Z",
-        "daysWaiting": 64,
+        "daysWaiting": 65,
         "labels": [
           "T-test",
           "T-core",
@@ -579,7 +579,7 @@
         "title": "fix(http): cancel local session requests on disconnect",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1328",
         "createdAt": "2026-10-07T11:26:48Z",
-        "daysWaiting": 61,
+        "daysWaiting": 62,
         "labels": [
           "T-test",
           "T-core",
@@ -596,7 +596,7 @@
         "title": "feat(transport): expose streamable HTTP Host header check",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1343",
         "createdAt": "2026-10-12T07:06:19Z",
-        "daysWaiting": 56,
+        "daysWaiting": 57,
         "labels": [
           "T-test",
           "T-core",
@@ -683,6 +683,19 @@
         "author": "figitaki"
       },
       {
+        "number": 1599,
+        "title": "fix(model): reject non-object params instead of sending an empty object",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1599",
+        "createdAt": "2026-12-08T06:49:21Z",
+        "daysWaiting": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 81,
+        "deletions": 2,
+        "reviewCount": 5,
+        "author": "passionworkeer"
+      },
+      {
         "number": 1596,
         "title": "fix(server): fail a task whose operation panics",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1596",
@@ -690,10 +703,23 @@
         "daysWaiting": 0,
         "labels": [],
         "isDraft": false,
-        "additions": 51,
-        "deletions": 2,
+        "additions": 82,
+        "deletions": 3,
         "reviewCount": 1,
         "author": "v3rysp3d"
+      },
+      {
+        "number": 1597,
+        "title": "fix(client): reject elicitation requests for undeclared modes with -32602",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1597",
+        "createdAt": "2026-12-08T01:29:33Z",
+        "daysWaiting": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 222,
+        "deletions": 22,
+        "reviewCount": 0,
+        "author": "Koobi33"
       },
       {
         "number": 1594,
@@ -733,29 +759,16 @@
         "deletions": 9,
         "reviewCount": 0,
         "author": "nuzzles"
-      },
-      {
-        "number": 1588,
-        "title": "fix(server): withdraw a task input request when its future is dropped",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1588",
-        "createdAt": "2026-12-07T17:02:01Z",
-        "daysWaiting": 0,
-        "labels": [],
-        "isDraft": false,
-        "additions": 79,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "phatstraws"
       }
     ],
     "review_time": {
-      "avg_hours": 90.2,
+      "avg_hours": 89.8,
       "median_hours": 27.2,
-      "p90_hours": 242.4,
-      "p95_hours": 390.1
+      "p90_hours": 241.8,
+      "p95_hours": 389.5
     },
     "merge_time": {
-      "avg_hours": 188.2,
+      "avg_hours": 187.2,
       "median_hours": 71.2
     },
     "code_review_rate_pct": 100,
@@ -763,7 +776,7 @@
     "avg_reviews_per_pr": 3.1,
     "by_size": {
       "small": 13,
-      "medium": 21,
+      "medium": 23,
       "large": 13
     }
   },
@@ -771,22 +784,22 @@
     "total_known": 194,
     "active_30d": 69,
     "first_time_30d": 51,
-    "retention_rate_pct": 21.7,
-    "churned_30d": 54,
-    "commits_per_week_avg": 14.1,
+    "retention_rate_pct": 22.1,
+    "churned_30d": 53,
+    "commits_per_week_avg": 14.2,
     "commits_per_week_trend": [
-      6,
-      19,
+      7,
+      18,
       8,
       6,
+      18,
+      8,
       16,
+      9,
+      20,
       10,
       15,
-      10,
-      19,
-      9,
-      11,
-      40
+      35
     ],
     "active_maintainers_30d": 4,
     "active_community_30d": 65,
@@ -1168,13 +1181,13 @@
         "file_count": 76
       },
       {
-        "path": "crates/rmcp/src/transport/",
+        "path": "crates/rmcp/src/",
         "pr_count": 38,
         "file_count": 7
       },
       {
-        "path": "crates/rmcp/src/",
-        "pr_count": 37,
+        "path": "crates/rmcp/src/transport/",
+        "pr_count": 38,
         "file_count": 7
       },
       {
@@ -1216,9 +1229,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 584790,
-    "last_week": 3744397,
-    "last_month": 14711877,
-    "total": 60973413
+    "daily": 585564,
+    "last_week": 3745171,
+    "last_month": 14712651,
+    "total": 61248540
   }
 }
