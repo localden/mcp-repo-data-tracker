@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T07:41:18.902Z",
+  "timestamp": "2026-12-20T14:12:25.370Z",
   "repository": {
     "stars": 4259,
     "forks": 789
@@ -10,9 +10,9 @@
     "closed_30d": 69,
     "closed_90d": 122,
     "opened_7d": 19,
-    "opened_30d": 82,
+    "opened_30d": 81,
     "opened_90d": 144,
-    "without_response_24h": 42,
+    "without_response_24h": 43,
     "without_response_7d": 29,
     "without_response_30d": 16,
     "issues_without_maintainer_response": [
@@ -21,7 +21,7 @@
         "title": "Rationalize feature flags for v3.0",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1067",
         "createdAt": "2026-07-28T12:42:25Z",
-        "daysWaiting": 144,
+        "daysWaiting": 145,
         "labels": [
           "T-documentation",
           "T-enhancement",
@@ -126,7 +126,7 @@
         "title": "Expose OAuth discovery and registration results for application-owned flows",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1371",
         "createdAt": "2026-10-16T09:00:58Z",
-        "daysWaiting": 64,
+        "daysWaiting": 65,
         "labels": [
           "T-security",
           "enhancement",
@@ -198,7 +198,7 @@
         "title": "streamable-http client: startup failures are reported as WorkerQuitReason::Fatal with the real error replaced by a synthetic \"Transport channel closed\"",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1441",
         "createdAt": "2026-11-10T10:12:58Z",
-        "daysWaiting": 39,
+        "daysWaiting": 40,
         "labels": [
           "T-service",
           "T-transport",
@@ -226,7 +226,7 @@
         "title": "auth: a `granted_scopes` written before 3.10.1 is treated as the original grant, so a narrowed refresh scope can never be re-requested",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1460",
         "createdAt": "2026-11-16T13:12:57Z",
-        "daysWaiting": 33,
+        "daysWaiting": 34,
         "labels": [
           "T-core",
           "T-security",
@@ -252,6 +252,20 @@
         "commentCount": 4
       },
       {
+        "number": 1488,
+        "title": "Implement SEP-3415: Events extension",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1488",
+        "createdAt": "2026-11-24T08:07:20Z",
+        "daysWaiting": 26,
+        "labels": [
+          "T-service",
+          "T-transport",
+          "enhancement",
+          "P2"
+        ],
+        "commentCount": 1
+      },
+      {
         "number": 1492,
         "title": "StreamableHttpServerConfig::with_sse_retry(None) does not disable SSE priming on LocalSessionManager request-wise streams",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1492",
@@ -267,25 +281,11 @@
         "commentCount": 4
       },
       {
-        "number": 1488,
-        "title": "Implement SEP-3415: Events extension",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1488",
-        "createdAt": "2026-11-24T08:07:20Z",
-        "daysWaiting": 25,
-        "labels": [
-          "T-service",
-          "T-transport",
-          "enhancement",
-          "P2"
-        ],
-        "commentCount": 1
-      },
-      {
         "number": 1510,
         "title": "Track SEP-3371 (consistent SDK extension points): gaps on main",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1510",
         "createdAt": "2026-11-28T08:28:11Z",
-        "daysWaiting": 21,
+        "daysWaiting": 22,
         "labels": [
           "T-handler",
           "T-service",
@@ -398,6 +398,20 @@
         "commentCount": 3
       },
       {
+        "number": 1630,
+        "title": "Streamable HTTP server rejects notifications without Mcp-Method on 2026-07-28",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1630",
+        "createdAt": "2026-12-10T10:30:06Z",
+        "daysWaiting": 10,
+        "labels": [
+          "T-transport",
+          "bug",
+          "ready for work",
+          "P2"
+        ],
+        "commentCount": 3
+      },
+      {
         "number": 1621,
         "title": "client: `notifications/cancelled` is sent for a request whose response was already read",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1621",
@@ -412,20 +426,6 @@
         "commentCount": 1
       },
       {
-        "number": 1630,
-        "title": "Streamable HTTP server rejects notifications without Mcp-Method on 2026-07-28",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1630",
-        "createdAt": "2026-12-10T10:30:06Z",
-        "daysWaiting": 9,
-        "labels": [
-          "T-transport",
-          "bug",
-          "ready for work",
-          "P2"
-        ],
-        "commentCount": 3
-      },
-      {
         "number": 1642,
         "title": "Streamable HTTP server: a request that races with a session's close gets 500 instead of 404",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1642",
@@ -438,6 +438,20 @@
           "P1"
         ],
         "commentCount": 7
+      },
+      {
+        "number": 1671,
+        "title": "Streamable HTTP server: duplicate `Last-Event-Id` headers silently resolve to the first value",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1671",
+        "createdAt": "2026-12-16T13:26:53Z",
+        "daysWaiting": 4,
+        "labels": [
+          "T-transport",
+          "bug",
+          "ready for work",
+          "P2"
+        ],
+        "commentCount": 1
       },
       {
         "number": 1685,
@@ -510,6 +524,21 @@
         "commentCount": 2
       },
       {
+        "number": 1694,
+        "title": "#[prompt] with Parameters<T> lists arguments alphabetically instead of in field order",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1694",
+        "createdAt": "2026-12-17T10:30:25Z",
+        "daysWaiting": 3,
+        "labels": [
+          "T-handler",
+          "T-macros",
+          "bug",
+          "ready for work",
+          "P2"
+        ],
+        "commentCount": 1
+      },
+      {
         "number": 1689,
         "title": "OAuth dynamic registration accepts an empty client ID",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1689",
@@ -539,20 +568,6 @@
         "commentCount": 1
       },
       {
-        "number": 1671,
-        "title": "Streamable HTTP server: duplicate `Last-Event-Id` headers silently resolve to the first value",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1671",
-        "createdAt": "2026-12-16T13:26:53Z",
-        "daysWaiting": 3,
-        "labels": [
-          "T-transport",
-          "bug",
-          "ready for work",
-          "P2"
-        ],
-        "commentCount": 1
-      },
-      {
         "number": 1695,
         "title": "#[tool_handler] / #[prompt_handler] default serverInfo reports rmcp's name and version",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1695",
@@ -567,10 +582,10 @@
         "commentCount": 1
       },
       {
-        "number": 1694,
-        "title": "#[prompt] with Parameters<T> lists arguments alphabetically instead of in field order",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1694",
-        "createdAt": "2026-12-17T10:30:25Z",
+        "number": 1698,
+        "title": "#[prompt_handler] silently replaces hand-written list_prompts / get_prompt",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1698",
+        "createdAt": "2026-12-18T10:08:12Z",
         "daysWaiting": 2,
         "labels": [
           "T-handler",
@@ -578,6 +593,21 @@
           "bug",
           "ready for work",
           "P2"
+        ],
+        "commentCount": 1
+      },
+      {
+        "number": 1708,
+        "title": "OAuth restore accepts another authorization server when its token_endpoint copies the recorded issuer",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1708",
+        "createdAt": "2026-12-19T13:16:57Z",
+        "daysWaiting": 1,
+        "labels": [
+          "T-security",
+          "T-transport",
+          "bug",
+          "ready for work",
+          "P0"
         ],
         "commentCount": 1
       },
@@ -607,36 +637,6 @@
           "bug",
           "ready for work",
           "P1"
-        ],
-        "commentCount": 1
-      },
-      {
-        "number": 1698,
-        "title": "#[prompt_handler] silently replaces hand-written list_prompts / get_prompt",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1698",
-        "createdAt": "2026-12-18T10:08:12Z",
-        "daysWaiting": 1,
-        "labels": [
-          "T-handler",
-          "T-macros",
-          "bug",
-          "ready for work",
-          "P2"
-        ],
-        "commentCount": 1
-      },
-      {
-        "number": 1708,
-        "title": "OAuth restore accepts another authorization server when its token_endpoint copies the recorded issuer",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/issues/1708",
-        "createdAt": "2026-12-19T13:16:57Z",
-        "daysWaiting": 0,
-        "labels": [
-          "T-security",
-          "T-transport",
-          "bug",
-          "ready for work",
-          "P0"
         ],
         "commentCount": 1
       }
@@ -687,14 +687,14 @@
     "reopen_rate": 0.02
   },
   "pulls": {
-    "open_count": 67,
+    "open_count": 66,
     "merged_7d": 33,
     "merged_30d": 112,
     "merged_90d": 219,
     "opened_7d": 53,
-    "opened_30d": 152,
+    "opened_30d": 151,
     "opened_90d": 280,
-    "closed_not_merged_90d": 28,
+    "closed_not_merged_90d": 29,
     "draft_count": 18,
     "without_review_24h": 43,
     "without_review_7d": 20,
@@ -824,7 +824,7 @@
         "title": "fix(test): gate cancelled response tests on stdio features",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1365",
         "createdAt": "2026-10-15T10:29:40Z",
-        "daysWaiting": 65,
+        "daysWaiting": 66,
         "labels": [
           "T-test",
           "T-config",
@@ -861,7 +861,7 @@
         "title": "fix(server): answer a known method with invalid params with -32602",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1375",
         "createdAt": "2026-10-17T07:53:00Z",
-        "daysWaiting": 63,
+        "daysWaiting": 64,
         "labels": [
           "T-test",
           "T-core",
@@ -933,7 +933,7 @@
         "title": "fix(streamable-http-server): keep slow per-request-negotiated SSE calls alive",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1421",
         "createdAt": "2026-11-01T09:34:17Z",
-        "daysWaiting": 48,
+        "daysWaiting": 49,
         "labels": [
           "T-test",
           "T-core",
@@ -1003,7 +1003,7 @@
         "title": "feat: support the Events extension (SEP-3415)",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1489",
         "createdAt": "2026-11-24T08:45:51Z",
-        "daysWaiting": 25,
+        "daysWaiting": 26,
         "labels": [
           "T-documentation",
           "T-test",
@@ -1056,6 +1056,22 @@
         "deletions": 34,
         "reviewCount": 3,
         "author": "ip2a"
+      },
+      {
+        "number": 1503,
+        "title": "fix(client): evict stale cached entry when refresh returns zero TTL",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1503",
+        "createdAt": "2026-11-25T13:11:51Z",
+        "daysWaiting": 25,
+        "labels": [
+          "T-core",
+          "T-service"
+        ],
+        "isDraft": false,
+        "additions": 248,
+        "deletions": 20,
+        "reviewCount": 3,
+        "author": "xgbtxy"
       },
       {
         "number": 1496,
@@ -1111,22 +1127,6 @@
         "deletions": 56,
         "reviewCount": 0,
         "author": "figitaki"
-      },
-      {
-        "number": 1503,
-        "title": "fix(client): evict stale cached entry when refresh returns zero TTL",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1503",
-        "createdAt": "2026-11-25T13:11:51Z",
-        "daysWaiting": 24,
-        "labels": [
-          "T-core",
-          "T-service"
-        ],
-        "isDraft": false,
-        "additions": 248,
-        "deletions": 20,
-        "reviewCount": 3,
-        "author": "xgbtxy"
       },
       {
         "number": 1570,
@@ -1288,6 +1288,22 @@
         "author": "Domin-Focus"
       },
       {
+        "number": 1655,
+        "title": "docs: use absolute links in the crate READMEs so they work on docs.rs",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1655",
+        "createdAt": "2026-12-14T13:18:48Z",
+        "daysWaiting": 6,
+        "labels": [
+          "T-documentation",
+          "T-macros"
+        ],
+        "isDraft": false,
+        "additions": 7,
+        "deletions": 7,
+        "reviewCount": 0,
+        "author": "rohitgollarahalli"
+      },
+      {
         "number": 1654,
         "title": "fix(auth): honor the redirect URI passed to scope upgrades",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1654",
@@ -1322,43 +1338,11 @@
         "author": "Gavinbombay"
       },
       {
-        "number": 1661,
-        "title": "fix(transport): kill the child process when its transport is dropped without a running runtime",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1661",
-        "createdAt": "2026-12-15T03:56:23Z",
-        "daysWaiting": 5,
-        "labels": [
-          "T-core",
-          "T-transport"
-        ],
-        "isDraft": false,
-        "additions": 108,
-        "deletions": 7,
-        "reviewCount": 0,
-        "author": "awagoner2019"
-      },
-      {
-        "number": 1655,
-        "title": "docs: use absolute links in the crate READMEs so they work on docs.rs",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1655",
-        "createdAt": "2026-12-14T13:18:48Z",
-        "daysWaiting": 5,
-        "labels": [
-          "T-documentation",
-          "T-macros"
-        ],
-        "isDraft": false,
-        "additions": 7,
-        "deletions": 7,
-        "reviewCount": 0,
-        "author": "rohitgollarahalli"
-      },
-      {
         "number": 1662,
         "title": "fix(examples): write the stdio servers' banner and logs to stderr",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1662",
         "createdAt": "2026-12-15T12:59:19Z",
-        "daysWaiting": 4,
+        "daysWaiting": 5,
         "labels": [
           "T-examples"
         ],
@@ -1373,7 +1357,7 @@
         "title": "fix(client): accept empty results that carry _meta",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1663",
         "createdAt": "2026-12-15T14:06:38Z",
-        "daysWaiting": 4,
+        "daysWaiting": 5,
         "labels": [
           "T-test",
           "T-config",
@@ -1385,6 +1369,22 @@
         "deletions": 9,
         "reviewCount": 2,
         "author": "Iamsohungrynow"
+      },
+      {
+        "number": 1661,
+        "title": "fix(transport): kill the child process when its transport is dropped without a running runtime",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1661",
+        "createdAt": "2026-12-15T03:56:23Z",
+        "daysWaiting": 5,
+        "labels": [
+          "T-core",
+          "T-transport"
+        ],
+        "isDraft": false,
+        "additions": 108,
+        "deletions": 7,
+        "reviewCount": 0,
+        "author": "awagoner2019"
       },
       {
         "number": 1669,
@@ -1425,6 +1425,40 @@
         "author": "chrisamber"
       },
       {
+        "number": 1670,
+        "title": "fix(auth): return access token from authorized OAuthState",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1670",
+        "createdAt": "2026-12-16T11:50:28Z",
+        "daysWaiting": 4,
+        "labels": [
+          "T-core",
+          "T-transport"
+        ],
+        "isDraft": false,
+        "additions": 27,
+        "deletions": 6,
+        "reviewCount": 1,
+        "author": "BlueX888"
+      },
+      {
+        "number": 1692,
+        "title": "feat(examples): demonstrate SEP-3635 uploads and downloads with rmcp",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1692",
+        "createdAt": "2026-12-17T08:56:33Z",
+        "daysWaiting": 3,
+        "labels": [
+          "T-documentation",
+          "T-test",
+          "T-CI",
+          "T-config"
+        ],
+        "isDraft": true,
+        "additions": 2832,
+        "deletions": 3,
+        "reviewCount": 0,
+        "author": "tsarlandie-oai"
+      },
+      {
         "number": 1681,
         "title": "fix(transport): return errors without an id to the request that was posted",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1681",
@@ -1440,6 +1474,42 @@
         "deletions": 5,
         "reviewCount": 2,
         "author": "r14dd"
+      },
+      {
+        "number": 1693,
+        "title": "Add optional request-counting middleware example",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1693",
+        "createdAt": "2026-12-17T08:56:36Z",
+        "daysWaiting": 3,
+        "labels": [
+          "T-documentation",
+          "T-test",
+          "T-CI",
+          "T-config"
+        ],
+        "isDraft": true,
+        "additions": 144,
+        "deletions": 3,
+        "reviewCount": 0,
+        "author": "tsarlandie-oai"
+      },
+      {
+        "number": 1691,
+        "title": "Add optional echo extension example",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1691",
+        "createdAt": "2026-12-17T08:56:31Z",
+        "daysWaiting": 3,
+        "labels": [
+          "T-documentation",
+          "T-test",
+          "T-CI",
+          "T-config"
+        ],
+        "isDraft": true,
+        "additions": 141,
+        "deletions": 3,
+        "reviewCount": 0,
+        "author": "tsarlandie-oai"
       },
       {
         "number": 1688,
@@ -1524,74 +1594,53 @@
         "author": "DavitGamtenadze"
       },
       {
-        "number": 1670,
-        "title": "fix(auth): return access token from authorized OAuthState",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1670",
-        "createdAt": "2026-12-16T11:50:28Z",
-        "daysWaiting": 3,
+        "number": 1701,
+        "title": "fix(transport): a stream the client does not read no longer blocks its session",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1701",
+        "createdAt": "2026-12-18T13:26:22Z",
+        "daysWaiting": 2,
         "labels": [
           "T-core",
           "T-transport"
         ],
-        "isDraft": false,
-        "additions": 27,
-        "deletions": 6,
+        "isDraft": true,
+        "additions": 543,
+        "deletions": 62,
         "reviewCount": 1,
-        "author": "BlueX888"
+        "author": "r14dd"
       },
       {
-        "number": 1692,
-        "title": "feat(examples): demonstrate SEP-3635 uploads and downloads with rmcp",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1692",
-        "createdAt": "2026-12-17T08:56:33Z",
+        "number": 1700,
+        "title": "fix(transport): return 404 for sessions closed during dispatch",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1700",
+        "createdAt": "2026-12-18T10:18:54Z",
         "daysWaiting": 2,
         "labels": [
-          "T-documentation",
           "T-test",
-          "T-CI",
-          "T-config"
+          "T-core",
+          "T-transport"
         ],
-        "isDraft": true,
-        "additions": 2832,
-        "deletions": 3,
-        "reviewCount": 0,
-        "author": "tsarlandie-oai"
+        "isDraft": false,
+        "additions": 459,
+        "deletions": 106,
+        "reviewCount": 1,
+        "author": "KevinGuo1007"
       },
       {
-        "number": 1693,
-        "title": "Add optional request-counting middleware example",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1693",
-        "createdAt": "2026-12-17T08:56:36Z",
+        "number": 1699,
+        "title": "fix(macros): keep hand-written list_prompts and get_prompt under #[prompt_handler]",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1699",
+        "createdAt": "2026-12-18T10:11:36Z",
         "daysWaiting": 2,
         "labels": [
-          "T-documentation",
           "T-test",
-          "T-CI",
-          "T-config"
+          "T-macros"
         ],
-        "isDraft": true,
-        "additions": 144,
-        "deletions": 3,
-        "reviewCount": 0,
-        "author": "tsarlandie-oai"
-      },
-      {
-        "number": 1691,
-        "title": "Add optional echo extension example",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1691",
-        "createdAt": "2026-12-17T08:56:31Z",
-        "daysWaiting": 2,
-        "labels": [
-          "T-documentation",
-          "T-test",
-          "T-CI",
-          "T-config"
-        ],
-        "isDraft": true,
-        "additions": 141,
-        "deletions": 3,
-        "reviewCount": 0,
-        "author": "tsarlandie-oai"
+        "isDraft": false,
+        "additions": 156,
+        "deletions": 25,
+        "reviewCount": 2,
+        "author": "Andrew-Velox"
       },
       {
         "number": 1697,
@@ -1677,22 +1726,6 @@
         "author": "corawz"
       },
       {
-        "number": 1701,
-        "title": "fix(transport): a stream the client does not read no longer blocks its session",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1701",
-        "createdAt": "2026-12-18T13:26:22Z",
-        "daysWaiting": 1,
-        "labels": [
-          "T-core",
-          "T-transport"
-        ],
-        "isDraft": true,
-        "additions": 543,
-        "deletions": 62,
-        "reviewCount": 1,
-        "author": "r14dd"
-      },
-      {
         "number": 1702,
         "title": "feat(rmcp): support task status subscriptions by task ID",
         "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1702",
@@ -1712,37 +1745,21 @@
         "author": "jonaspauleta"
       },
       {
-        "number": 1700,
-        "title": "fix(transport): return 404 for sessions closed during dispatch",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1700",
-        "createdAt": "2026-12-18T10:18:54Z",
-        "daysWaiting": 1,
+        "number": 1709,
+        "title": "fix(auth): stop a token endpoint from matching a recorded issuer",
+        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1709",
+        "createdAt": "2026-12-19T21:24:08Z",
+        "daysWaiting": 0,
         "labels": [
-          "T-test",
+          "T-documentation",
           "T-core",
           "T-transport"
         ],
         "isDraft": false,
-        "additions": 459,
-        "deletions": 106,
+        "additions": 34,
+        "deletions": 11,
         "reviewCount": 1,
-        "author": "KevinGuo1007"
-      },
-      {
-        "number": 1699,
-        "title": "fix(macros): keep hand-written list_prompts and get_prompt under #[prompt_handler]",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1699",
-        "createdAt": "2026-12-18T10:11:36Z",
-        "daysWaiting": 1,
-        "labels": [
-          "T-test",
-          "T-macros"
-        ],
-        "isDraft": false,
-        "additions": 156,
-        "deletions": 25,
-        "reviewCount": 2,
-        "author": "Andrew-Velox"
+        "author": "DaleSeo"
       },
       {
         "number": 1714,
@@ -1757,7 +1774,7 @@
         "isDraft": false,
         "additions": 149,
         "deletions": 8,
-        "reviewCount": 0,
+        "reviewCount": 1,
         "author": "Tidehyc"
       },
       {
@@ -1774,7 +1791,7 @@
         "isDraft": false,
         "additions": 273,
         "deletions": 6,
-        "reviewCount": 0,
+        "reviewCount": 1,
         "author": "DaleSeo"
       },
       {
@@ -1791,41 +1808,8 @@
         "isDraft": false,
         "additions": 32,
         "deletions": 11,
-        "reviewCount": 0,
+        "reviewCount": 1,
         "author": "DaleSeo"
-      },
-      {
-        "number": 1709,
-        "title": "fix(auth): stop a token endpoint from matching a recorded issuer",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1709",
-        "createdAt": "2026-12-19T21:24:08Z",
-        "daysWaiting": 0,
-        "labels": [
-          "T-documentation",
-          "T-core",
-          "T-transport"
-        ],
-        "isDraft": false,
-        "additions": 34,
-        "deletions": 11,
-        "reviewCount": 0,
-        "author": "DaleSeo"
-      },
-      {
-        "number": 1712,
-        "title": "auth: restrict StoredCredentials::recorded_for token_endpoint fallback to missing issuer",
-        "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1712",
-        "createdAt": "2026-12-19T22:04:58Z",
-        "daysWaiting": 0,
-        "labels": [
-          "T-core",
-          "T-transport"
-        ],
-        "isDraft": false,
-        "additions": 28,
-        "deletions": 12,
-        "reviewCount": 0,
-        "author": "FORMLESSPWNS"
       },
       {
         "number": 1710,
@@ -1852,10 +1836,10 @@
       "median_hours": 62.5
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 11.3,
+    "rejection_rate_pct": 11.7,
     "avg_reviews_per_pr": 3.4,
     "by_size": {
-      "small": 20,
+      "small": 19,
       "medium": 29,
       "large": 18
     }
@@ -1863,8 +1847,8 @@
   "contributors": {
     "total_known": 226,
     "active_30d": 86,
-    "first_time_30d": 68,
-    "retention_rate_pct": 23.7,
+    "first_time_30d": 67,
+    "retention_rate_pct": 25,
     "churned_30d": 45,
     "commits_per_week_avg": 17.2,
     "commits_per_week_trend": [
@@ -1874,8 +1858,8 @@
       12,
       11,
       13,
-      10,
-      20,
+      11,
+      19,
       11,
       34,
       31,
@@ -2361,6 +2345,6 @@
     "daily": 527733,
     "last_week": 4192921,
     "last_month": 15818260,
-    "total": 68260138
+    "total": 68378679
   }
 }
