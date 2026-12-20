@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-19T21:13:15.794Z",
+  "timestamp": "2026-12-20T00:28:50.127Z",
   "repository": {
-    "stars": 25202,
-    "forks": 4278
+    "stars": 25203,
+    "forks": 4279
   },
   "issues": {
     "open_count": 132,
@@ -228,7 +228,7 @@
         "title": "MCP client doesn't not initialize new session when getting 404 session not found",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/1676",
         "createdAt": "2025-11-26T22:51:16Z",
-        "daysWaiting": 387,
+        "daysWaiting": 388,
         "labels": [
           "bug",
           "improves spec compliance",
@@ -687,7 +687,7 @@
         "title": "perf: JSONRPCMessage smart union scores all four branches on every inbound message",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3136",
         "createdAt": "2026-07-19T22:45:48Z",
-        "daysWaiting": 152,
+        "daysWaiting": 153,
         "labels": [
           "v2",
           "enhancement",
@@ -713,6 +713,20 @@
         "commentCount": 4
       },
       {
+        "number": 3257,
+        "title": "`handle_get_stream` reconnects indefinitely when the server ends the GET stream normally (`attempt = 0` defeats `MAX_RECONNECTION_ATTEMPTS`)",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3257",
+        "createdAt": "2026-08-05T21:38:20Z",
+        "daysWaiting": 136,
+        "labels": [
+          "bug",
+          "v2",
+          "P2",
+          "v1"
+        ],
+        "commentCount": 2
+      },
+      {
         "number": 3256,
         "title": "OAuth client can never recover from an expired DCR client secret — even though the SDK's own server issues and enforces one",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3256",
@@ -725,20 +739,6 @@
           "v1"
         ],
         "commentCount": 1
-      },
-      {
-        "number": 3257,
-        "title": "`handle_get_stream` reconnects indefinitely when the server ends the GET stream normally (`attempt = 0` defeats `MAX_RECONNECTION_ATTEMPTS`)",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3257",
-        "createdAt": "2026-08-05T21:38:20Z",
-        "daysWaiting": 135,
-        "labels": [
-          "bug",
-          "v2",
-          "P2",
-          "v1"
-        ],
-        "commentCount": 2
       },
       {
         "number": 3281,
@@ -815,7 +815,7 @@
         "title": "DNS rebinding :* allowlist matches Host/Origin suffixes that are not ports",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3463",
         "createdAt": "2026-09-06T23:33:29Z",
-        "daysWaiting": 103,
+        "daysWaiting": 104,
         "labels": [
           "bug",
           "v2",
@@ -841,7 +841,7 @@
         "title": "A tool with a *args or **kwargs parameter is registered with a schema it can never satisfy",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3514",
         "createdAt": "2026-09-16T22:00:33Z",
-        "daysWaiting": 93,
+        "daysWaiting": 94,
         "labels": [
           "bug",
           "v2",
@@ -854,7 +854,7 @@
         "title": "A resource template with a non-ASCII or space literal is advertised but can never be read",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3526",
         "createdAt": "2026-09-18T00:28:39Z",
-        "daysWaiting": 92,
+        "daysWaiting": 93,
         "labels": [
           "bug",
           "v2",
@@ -1065,7 +1065,7 @@
         "title": "Ordinary-class structured outputs discard Annotated field constraints and accept invalid values",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3712",
         "createdAt": "2026-10-14T22:07:32Z",
-        "daysWaiting": 65,
+        "daysWaiting": 66,
         "labels": [
           "bug",
           "v2",
@@ -1078,7 +1078,7 @@
         "title": "Dataclass structured outputs mishandle slots and InitVar fields",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3711",
         "createdAt": "2026-10-14T22:07:31Z",
-        "daysWaiting": 65,
+        "daysWaiting": 66,
         "labels": [
           "bug",
           "v2",
@@ -1154,7 +1154,7 @@
         "title": "Modern Streamable HTTP JSON response mode does not observe client disconnects",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3762",
         "createdAt": "2026-10-25T22:04:27Z",
-        "daysWaiting": 54,
+        "daysWaiting": 55,
         "labels": [
           "bug",
           "v2",
@@ -1163,23 +1163,11 @@
         "commentCount": 6
       },
       {
-        "number": 3768,
-        "title": " Issuers are compared after URL normalisation; partial CIMD client_id URL validation",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3768",
-        "createdAt": "2026-10-26T18:38:40Z",
-        "daysWaiting": 54,
-        "labels": [
-          "bug",
-          "v2"
-        ],
-        "commentCount": 3
-      },
-      {
         "number": 3763,
         "title": "2026 Streamable HTTP rejects whitespace-padded Mcp-Name values",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3763",
         "createdAt": "2026-10-25T22:04:28Z",
-        "daysWaiting": 54,
+        "daysWaiting": 55,
         "labels": [
           "bug",
           "v2",
@@ -1192,11 +1180,23 @@
         "title": "[Bug]: Inconsistent structured output wrapping and opt-out for typing.Dict and typing sequence generics in func_metadata",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3771",
         "createdAt": "2026-10-27T00:20:18Z",
-        "daysWaiting": 53,
+        "daysWaiting": 54,
         "labels": [
           "bug",
           "v2",
           "v1"
+        ],
+        "commentCount": 3
+      },
+      {
+        "number": 3768,
+        "title": " Issuers are compared after URL normalisation; partial CIMD client_id URL validation",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3768",
+        "createdAt": "2026-10-26T18:38:40Z",
+        "daysWaiting": 54,
+        "labels": [
+          "bug",
+          "v2"
         ],
         "commentCount": 3
       },
@@ -1365,6 +1365,19 @@
         "commentCount": 4
       },
       {
+        "number": 3886,
+        "title": "Tool return annotations for `Enum`/`UUID`/`datetime`/`Decimal`/`Path` drop structured output, and `AnyUrl`/`AnyHttpUrl` silently emit `{}`",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3886",
+        "createdAt": "2026-11-21T05:35:35Z",
+        "daysWaiting": 28,
+        "labels": [
+          "bug",
+          "v2",
+          "v1"
+        ],
+        "commentCount": 3
+      },
+      {
         "number": 3891,
         "title": "StreamableHTTPServerTransport: TOCTOU race between GET 409 conflict check and standalone SSE slot registration allows concurrent GET streams",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3891",
@@ -1376,19 +1389,6 @@
           "v1"
         ],
         "commentCount": 3
-      },
-      {
-        "number": 3886,
-        "title": "Tool return annotations for `Enum`/`UUID`/`datetime`/`Decimal`/`Path` drop structured output, and `AnyUrl`/`AnyHttpUrl` silently emit `{}`",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3886",
-        "createdAt": "2026-11-21T05:35:35Z",
-        "daysWaiting": 28,
-        "labels": [
-          "bug",
-          "v2",
-          "v1"
-        ],
-        "commentCount": 2
       },
       {
         "number": 3881,
@@ -1464,7 +1464,7 @@
         "title": "[v2] add_tool rejects an explicitly named functools.partial",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3985",
         "createdAt": "2026-12-06T21:25:09Z",
-        "daysWaiting": 12,
+        "daysWaiting": 13,
         "labels": [
           "v2"
         ],
@@ -1588,6 +1588,15 @@
         "commentCount": 2
       },
       {
+        "number": 4148,
+        "title": "`mcp install ~/server.py` writes a path with a literal `~` into claude_desktop_config.json",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4148",
+        "createdAt": "2026-12-17T23:23:20Z",
+        "daysWaiting": 2,
+        "labels": [],
+        "commentCount": 1
+      },
+      {
         "number": 4141,
         "title": "mcp run/dev/install fail on server files using from __future__ import annotations with dataclasses or nested models",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4141",
@@ -1595,6 +1604,15 @@
         "daysWaiting": 2,
         "labels": [],
         "commentCount": 1
+      },
+      {
+        "number": 4147,
+        "title": "security: enforce strict ASCII port matching on wildcard Host/Origin allowlists",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4147",
+        "createdAt": "2026-12-17T22:23:43Z",
+        "daysWaiting": 2,
+        "labels": [],
+        "commentCount": 0
       },
       {
         "number": 4134,
@@ -1615,15 +1633,6 @@
         "commentCount": 1
       },
       {
-        "number": 4148,
-        "title": "`mcp install ~/server.py` writes a path with a literal `~` into claude_desktop_config.json",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4148",
-        "createdAt": "2026-12-17T23:23:20Z",
-        "daysWaiting": 1,
-        "labels": [],
-        "commentCount": 1
-      },
-      {
         "number": 4149,
         "title": "[v2] One tool with a spec-invalid inputSchema makes list_tools() fail for the whole server",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4149",
@@ -1640,24 +1649,15 @@
         "daysWaiting": 1,
         "labels": [],
         "commentCount": 2
-      },
-      {
-        "number": 4147,
-        "title": "security: enforce strict ASCII port matching on wildcard Host/Origin allowlists",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4147",
-        "createdAt": "2026-12-17T22:23:43Z",
-        "daysWaiting": 1,
-        "labels": [],
-        "commentCount": 0
       }
     ],
     "by_label": {
-      "enhancement": 33,
-      "P2": 25,
-      "needs decision": 13,
       "bug": 72,
       "v2": 68,
       "v1": 41,
+      "enhancement": 33,
+      "P2": 25,
+      "needs decision": 13,
       "auth": 10,
       "ready for work": 17,
       "fix proposed": 8,
@@ -1697,7 +1697,7 @@
     "merged_30d": 113,
     "merged_90d": 164,
     "opened_7d": 80,
-    "opened_30d": 212,
+    "opened_30d": 211,
     "opened_90d": 393,
     "closed_not_merged_90d": 365,
     "draft_count": 8,
@@ -1725,7 +1725,7 @@
         "title": "fix: correct unknown tool/prompt/resource error handling",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/1872",
         "createdAt": "2026-01-15T21:57:07Z",
-        "daysWaiting": 337,
+        "daysWaiting": 338,
         "labels": [
           "bug",
           "improves spec compliance",
@@ -1739,6 +1739,19 @@
         "author": "DePasqualeOrg"
       },
       {
+        "number": 2387,
+        "title": "Add richer OTel MCP span attributes",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/2387",
+        "createdAt": "2026-04-02T23:33:59Z",
+        "daysWaiting": 261,
+        "labels": [],
+        "isDraft": false,
+        "additions": 196,
+        "deletions": 17,
+        "reviewCount": 4,
+        "author": "Kludex"
+      },
+      {
         "number": 2388,
         "title": "Add MCP proxy helper",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/2388",
@@ -1748,19 +1761,6 @@
         "isDraft": true,
         "additions": 699,
         "deletions": 12,
-        "reviewCount": 4,
-        "author": "Kludex"
-      },
-      {
-        "number": 2387,
-        "title": "Add richer OTel MCP span attributes",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/2387",
-        "createdAt": "2026-04-02T23:33:59Z",
-        "daysWaiting": 260,
-        "labels": [],
-        "isDraft": false,
-        "additions": 196,
-        "deletions": 17,
         "reviewCount": 4,
         "author": "Kludex"
       },
@@ -1847,7 +1847,7 @@
         "title": "fix: exit stdio server cleanly on interrupt",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/2745",
         "createdAt": "2026-06-01T00:03:58Z",
-        "daysWaiting": 201,
+        "daysWaiting": 202,
         "labels": [],
         "isDraft": false,
         "additions": 41,
@@ -2012,24 +2012,11 @@
         "author": "dongjiang1989"
       },
       {
-        "number": 3175,
-        "title": "fix(client): don't send client_id in token body under client_secret_b…",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3175",
-        "createdAt": "2026-07-26T07:52:33Z",
-        "daysWaiting": 146,
-        "labels": [],
-        "isDraft": false,
-        "additions": 51,
-        "deletions": 28,
-        "reviewCount": 1,
-        "author": "manjunathbhaskar"
-      },
-      {
         "number": 3173,
         "title": "Typed custom server notifications; warn on unbound client-side drops",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3173",
         "createdAt": "2026-07-25T22:27:01Z",
-        "daysWaiting": 146,
+        "daysWaiting": 147,
         "labels": [],
         "isDraft": false,
         "additions": 171,
@@ -2042,13 +2029,26 @@
         "title": "Trim the migration guide to genuine v1-to-v2 breaking changes",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3183",
         "createdAt": "2026-07-26T22:51:46Z",
-        "daysWaiting": 145,
+        "daysWaiting": 146,
         "labels": [],
         "isDraft": false,
         "additions": 1173,
         "deletions": 1512,
         "reviewCount": 5,
         "author": "maxisbey"
+      },
+      {
+        "number": 3175,
+        "title": "fix(client): don't send client_id in token body under client_secret_b…",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3175",
+        "createdAt": "2026-07-26T07:52:33Z",
+        "daysWaiting": 146,
+        "labels": [],
+        "isDraft": false,
+        "additions": 51,
+        "deletions": 28,
+        "reviewCount": 1,
+        "author": "manjunathbhaskar"
       },
       {
         "number": 3192,
@@ -2107,7 +2107,7 @@
         "title": "Let a token verifier gate the server without AuthSettings",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3292",
         "createdAt": "2026-08-11T21:27:27Z",
-        "daysWaiting": 129,
+        "daysWaiting": 130,
         "labels": [],
         "isDraft": false,
         "additions": 275,
@@ -2478,10 +2478,10 @@
   },
   "contributors": {
     "total_known": 1314,
-    "active_30d": 107,
-    "first_time_30d": 99,
+    "active_30d": 106,
+    "first_time_30d": 98,
     "retention_rate_pct": 6.5,
-    "churned_30d": 86,
+    "churned_30d": 87,
     "commits_per_week_avg": 13.4,
     "commits_per_week_trend": [
       29,
@@ -2498,7 +2498,7 @@
       56
     ],
     "active_maintainers_30d": 0,
-    "active_community_30d": 107,
+    "active_community_30d": 106,
     "allContributors": [
       "00200200",
       "0717376",
@@ -3863,7 +3863,6 @@
       "ajinb",
       "akv2011",
       "ameencaslam",
-      "ar-ramchandra",
       "ashishdhillon",
       "austinmuthoka85-eng",
       "beartester34",
@@ -4083,9 +4082,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 10383087,
-    "last_week": 98465386,
-    "last_month": 395767930,
-    "total": 3221980349
+    "daily": 14098,
+    "last_week": 89470027,
+    "last_month": 385606100,
+    "total": 3223240961
   }
 }
