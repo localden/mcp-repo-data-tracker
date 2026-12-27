@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-27T17:50:37.163Z",
+  "timestamp": "2026-12-27T21:56:11.638Z",
   "repository": {
-    "stars": 25279,
-    "forks": 4331
+    "stars": 25282,
+    "forks": 4332
   },
   "issues": {
     "open_count": 156,
     "closed_7d": 1,
-    "closed_30d": 252,
+    "closed_30d": 251,
     "closed_90d": 330,
-    "opened_7d": 22,
+    "opened_7d": 21,
     "opened_30d": 83,
     "opened_90d": 220,
     "without_response_24h": 155,
-    "without_response_7d": 135,
+    "without_response_7d": 136,
     "without_response_30d": 106,
     "issues_without_maintainer_response": [
       {
@@ -81,7 +81,7 @@
           "ready for work",
           "P1"
         ],
-        "commentCount": 16
+        "commentCount": 17
       },
       {
         "number": 915,
@@ -170,7 +170,7 @@
         "title": "Using /.well-known/ OAuth endpoints behind custom path on GKE",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/1335",
         "createdAt": "2025-09-02T19:48:45Z",
-        "daysWaiting": 480,
+        "daysWaiting": 481,
         "labels": [
           "good first issue",
           "question",
@@ -321,7 +321,7 @@
         "title": "HTTP transport swallows non-2xx status codes causing client to hang",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/2110",
         "createdAt": "2026-02-19T20:29:41Z",
-        "daysWaiting": 310,
+        "daysWaiting": 311,
         "labels": [
           "bug",
           "v2",
@@ -398,7 +398,7 @@
         "title": "Mark SSE transport as deprecated",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/2278",
         "createdAt": "2026-03-11T19:17:06Z",
-        "daysWaiting": 290,
+        "daysWaiting": 291,
         "labels": [
           "v2",
           "improves spec compliance",
@@ -413,7 +413,7 @@
         "title": "Add remove_prompt() and remove_resource() for parity with remove_tool()",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/2331",
         "createdAt": "2026-03-22T20:27:00Z",
-        "daysWaiting": 279,
+        "daysWaiting": 280,
         "labels": [
           "enhancement",
           "P3",
@@ -451,7 +451,7 @@
         "title": "Bug: AssertionError: Request already responded to — cancellation race in v1.27.0",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/2416",
         "createdAt": "2026-04-09T20:25:05Z",
-        "daysWaiting": 261,
+        "daysWaiting": 262,
         "labels": [
           "bug",
           "ready for work",
@@ -465,7 +465,7 @@
         "title": "Specific ToolNotFoundError for easier handling than ToolError in multi-tenant environments",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/2422",
         "createdAt": "2026-04-10T20:31:46Z",
-        "daysWaiting": 260,
+        "daysWaiting": 261,
         "labels": [
           "enhancement",
           "P3",
@@ -520,7 +520,7 @@
         "title": "Streamable HTTP server silently drops in-flight request when client reuses a JSON-RPC id",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/2655",
         "createdAt": "2026-05-21T19:59:05Z",
-        "daysWaiting": 219,
+        "daysWaiting": 220,
         "labels": [
           "bug",
           "ready for work",
@@ -629,7 +629,7 @@
         "title": "dict[str, T] tool return types lose Annotated/Field metadata in output schema",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/2935",
         "createdAt": "2026-06-20T20:39:43Z",
-        "daysWaiting": 189,
+        "daysWaiting": 190,
         "labels": [
           "bug",
           "v2",
@@ -713,6 +713,20 @@
         "commentCount": 4
       },
       {
+        "number": 3257,
+        "title": "`handle_get_stream` reconnects indefinitely when the server ends the GET stream normally (`attempt = 0` defeats `MAX_RECONNECTION_ATTEMPTS`)",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3257",
+        "createdAt": "2026-08-05T21:38:20Z",
+        "daysWaiting": 144,
+        "labels": [
+          "bug",
+          "v2",
+          "P2",
+          "v1"
+        ],
+        "commentCount": 2
+      },
+      {
         "number": 3256,
         "title": "OAuth client can never recover from an expired DCR client secret — even though the SDK's own server issues and enforces one",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3256",
@@ -725,20 +739,6 @@
           "v1"
         ],
         "commentCount": 1
-      },
-      {
-        "number": 3257,
-        "title": "`handle_get_stream` reconnects indefinitely when the server ends the GET stream normally (`attempt = 0` defeats `MAX_RECONNECTION_ATTEMPTS`)",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3257",
-        "createdAt": "2026-08-05T21:38:20Z",
-        "daysWaiting": 143,
-        "labels": [
-          "bug",
-          "v2",
-          "P2",
-          "v1"
-        ],
-        "commentCount": 2
       },
       {
         "number": 3281,
@@ -834,7 +834,7 @@
           "v2",
           "v1"
         ],
-        "commentCount": 3
+        "commentCount": 4
       },
       {
         "number": 3514,
@@ -876,6 +876,19 @@
         "commentCount": 5
       },
       {
+        "number": 3573,
+        "title": "func_metadata raises uncaught PydanticSchemaGenerationError for Iterator/AsyncIterator tool return annotations instead of the unstructured fallback",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3573",
+        "createdAt": "2026-09-23T19:25:58Z",
+        "daysWaiting": 95,
+        "labels": [
+          "bug",
+          "v2",
+          "v1"
+        ],
+        "commentCount": 5
+      },
+      {
         "number": 3570,
         "title": "OAuthClientProvider: no supported way to override endpoints or customize authorization state generation",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3570",
@@ -885,19 +898,6 @@
           "enhancement"
         ],
         "commentCount": 1
-      },
-      {
-        "number": 3573,
-        "title": "func_metadata raises uncaught PydanticSchemaGenerationError for Iterator/AsyncIterator tool return annotations instead of the unstructured fallback",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3573",
-        "createdAt": "2026-09-23T19:25:58Z",
-        "daysWaiting": 94,
-        "labels": [
-          "bug",
-          "v2",
-          "v1"
-        ],
-        "commentCount": 5
       },
       {
         "number": 3576,
@@ -989,7 +989,7 @@
         "title": "`MCPServer` answers an unknown tool with an `isError` result; the spec (and the TS SDK) use JSON-RPC `-32602`",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3659",
         "createdAt": "2026-10-08T19:17:20Z",
-        "daysWaiting": 79,
+        "daysWaiting": 80,
         "labels": [
           "bug",
           "v2",
@@ -1163,6 +1163,18 @@
         "commentCount": 6
       },
       {
+        "number": 3768,
+        "title": " Issuers are compared after URL normalisation; partial CIMD client_id URL validation",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3768",
+        "createdAt": "2026-10-26T18:38:40Z",
+        "daysWaiting": 62,
+        "labels": [
+          "bug",
+          "v2"
+        ],
+        "commentCount": 3
+      },
+      {
         "number": 3763,
         "title": "2026 Streamable HTTP rejects whitespace-padded Mcp-Name values",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3763",
@@ -1189,18 +1201,6 @@
         "commentCount": 3
       },
       {
-        "number": 3768,
-        "title": " Issuers are compared after URL normalisation; partial CIMD client_id URL validation",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3768",
-        "createdAt": "2026-10-26T18:38:40Z",
-        "daysWaiting": 61,
-        "labels": [
-          "bug",
-          "v2"
-        ],
-        "commentCount": 3
-      },
-      {
         "number": 3781,
         "title": "OAuth scope selection falls back to the authorization server's scopes_supported, which the spec does not allow",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3781",
@@ -1218,7 +1218,20 @@
         "title": "streamable HTTP: integer and string request ids with the same text share one response stream; a string id can displace the GET stream",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3786",
         "createdAt": "2026-10-29T19:43:17Z",
-        "daysWaiting": 58,
+        "daysWaiting": 59,
+        "labels": [
+          "bug",
+          "v2",
+          "v1"
+        ],
+        "commentCount": 4
+      },
+      {
+        "number": 3792,
+        "title": "ClientSessionGroup silently omits later pages of tools, resources, and prompts",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3792",
+        "createdAt": "2026-10-31T17:36:31Z",
+        "daysWaiting": 57,
         "labels": [
           "bug",
           "v2",
@@ -1238,19 +1251,6 @@
           "v1"
         ],
         "commentCount": 2
-      },
-      {
-        "number": 3792,
-        "title": "ClientSessionGroup silently omits later pages of tools, resources, and prompts",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3792",
-        "createdAt": "2026-10-31T17:36:31Z",
-        "daysWaiting": 57,
-        "labels": [
-          "bug",
-          "v2",
-          "v1"
-        ],
-        "commentCount": 3
       },
       {
         "number": 3811,
@@ -1406,13 +1406,22 @@
         "title": "Tools returning NaN or inf still fail on the client (follow-up to #3341)",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3897",
         "createdAt": "2026-11-22T20:06:18Z",
-        "daysWaiting": 34,
+        "daysWaiting": 35,
         "labels": [
           "bug",
           "v2",
           "v1"
         ],
         "commentCount": 5
+      },
+      {
+        "number": 3947,
+        "title": "Sampling tool_result validation skips all but the last message",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3947",
+        "createdAt": "2026-11-28T20:12:17Z",
+        "daysWaiting": 29,
+        "labels": [],
+        "commentCount": 1
       },
       {
         "number": 3945,
@@ -1431,15 +1440,6 @@
         "daysWaiting": 29,
         "labels": [],
         "commentCount": 2
-      },
-      {
-        "number": 3947,
-        "title": "Sampling tool_result validation skips all but the last message",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3947",
-        "createdAt": "2026-11-28T20:12:17Z",
-        "daysWaiting": 28,
-        "labels": [],
-        "commentCount": 1
       },
       {
         "number": 3956,
@@ -1464,7 +1464,7 @@
         "title": "[v2] add_tool rejects an explicitly named functools.partial",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3985",
         "createdAt": "2026-12-06T21:25:09Z",
-        "daysWaiting": 20,
+        "daysWaiting": 21,
         "labels": [
           "v2"
         ],
@@ -1570,6 +1570,15 @@
         "commentCount": 1
       },
       {
+        "number": 4141,
+        "title": "mcp run/dev/install fail on server files using from __future__ import annotations with dataclasses or nested models",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4141",
+        "createdAt": "2026-12-17T18:08:19Z",
+        "daysWaiting": 10,
+        "labels": [],
+        "commentCount": 2
+      },
+      {
         "number": 4132,
         "title": "call_tool skips output schema validation for a tool on page 2 of tools/list",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4132",
@@ -1624,15 +1633,6 @@
         "commentCount": 2
       },
       {
-        "number": 4141,
-        "title": "mcp run/dev/install fail on server files using from __future__ import annotations with dataclasses or nested models",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4141",
-        "createdAt": "2026-12-17T18:08:19Z",
-        "daysWaiting": 9,
-        "labels": [],
-        "commentCount": 2
-      },
-      {
         "number": 4151,
         "title": "Prompt.render() wraps non-list/tuple Sequence returns (e.g. deque) as JSON text",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4151",
@@ -1649,6 +1649,15 @@
         "daysWaiting": 9,
         "labels": [],
         "commentCount": 0
+      },
+      {
+        "number": 4179,
+        "title": "ToolManager(tools=...) overwrites the first tool on duplicate names",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4179",
+        "createdAt": "2026-12-20T18:40:55Z",
+        "daysWaiting": 7,
+        "labels": [],
+        "commentCount": 4
       },
       {
         "number": 4175,
@@ -1680,15 +1689,6 @@
           "v2"
         ],
         "commentCount": 0
-      },
-      {
-        "number": 4179,
-        "title": "ToolManager(tools=...) overwrites the first tool on duplicate names",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4179",
-        "createdAt": "2026-12-20T18:40:55Z",
-        "daysWaiting": 6,
-        "labels": [],
-        "commentCount": 4
       },
       {
         "number": 4182,
@@ -1817,6 +1817,15 @@
         "commentCount": 1
       },
       {
+        "number": 4227,
+        "title": "MCPServer prompt with a list parameter cannot be rendered from prompts/get",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4227",
+        "createdAt": "2026-12-25T18:46:52Z",
+        "daysWaiting": 2,
+        "labels": [],
+        "commentCount": 1
+      },
+      {
         "number": 4224,
         "title": "`None` items in a list result are silently dropped from `content`",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4224",
@@ -1853,15 +1862,6 @@
         "commentCount": 2
       },
       {
-        "number": 4227,
-        "title": "MCPServer prompt with a list parameter cannot be rendered from prompts/get",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4227",
-        "createdAt": "2026-12-25T18:46:52Z",
-        "daysWaiting": 1,
-        "labels": [],
-        "commentCount": 1
-      },
-      {
         "number": 4243,
         "title": "Public way to tell an MCP message from other requests on a Streamable HTTP client",
         "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4243",
@@ -1873,19 +1873,19 @@
     ],
     "by_label": {
       "bug": 72,
-      "needs confirmation": 5,
       "v2": 70,
+      "v1": 41,
+      "ready for work": 17,
+      "P1": 13,
+      "needs confirmation": 5,
       "auth": 10,
       "P2": 25,
-      "v1": 41,
       "good first issue": 3,
       "question": 2,
       "enhancement": 33,
       "needs decision": 13,
-      "ready for work": 17,
       "P3": 14,
       "documentation": 1,
-      "P1": 13,
       "spec-2026-07-28": 7,
       "fix proposed": 8,
       "improves spec compliance": 3,
@@ -1906,18 +1906,18 @@
     },
     "label_coverage_pct": 69.9,
     "unlabeled_count": 47,
-    "stale_30d": 68,
-    "stale_60d": 36,
+    "stale_30d": 65,
+    "stale_60d": 35,
     "stale_90d": 20,
     "reopen_rate": 0.01
   },
   "pulls": {
     "open_count": 58,
-    "merged_7d": 9,
+    "merged_7d": 7,
     "merged_30d": 124,
     "merged_90d": 174,
     "opened_7d": 43,
-    "opened_30d": 220,
+    "opened_30d": 219,
     "opened_90d": 424,
     "closed_not_merged_90d": 384,
     "draft_count": 8,
@@ -1989,7 +1989,7 @@
         "title": "Fix infinite reconnection loop in StreamableHTTP client",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/2395",
         "createdAt": "2026-04-05T18:49:59Z",
-        "daysWaiting": 265,
+        "daysWaiting": 266,
         "labels": [],
         "isDraft": false,
         "additions": 90,
@@ -2041,7 +2041,7 @@
         "title": "fix(stdio): drain responses and bound stdout shutdown after EOF",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/2680",
         "createdAt": "2026-05-25T20:27:07Z",
-        "daysWaiting": 215,
+        "daysWaiting": 216,
         "labels": [],
         "isDraft": false,
         "additions": 1060,
@@ -2054,7 +2054,7 @@
         "title": "fix(client): respect negotiated capabilities in ClientSessionGroup",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/2698",
         "createdAt": "2026-05-26T20:40:26Z",
-        "daysWaiting": 214,
+        "daysWaiting": 215,
         "labels": [],
         "isDraft": false,
         "additions": 113,
@@ -2093,13 +2093,26 @@
         "title": "Add experimental Server Cards support (SEP-2127)",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/2951",
         "createdAt": "2026-06-22T19:44:02Z",
-        "daysWaiting": 187,
+        "daysWaiting": 188,
         "labels": [],
         "isDraft": false,
         "additions": 840,
         "deletions": 0,
         "reviewCount": 29,
         "author": "SamMorrowDrums"
+      },
+      {
+        "number": 3005,
+        "title": "Add the SEP-2663 Tasks extension (core)",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3005",
+        "createdAt": "2026-06-26T21:07:36Z",
+        "daysWaiting": 184,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3275,
+        "deletions": 74,
+        "reviewCount": 34,
+        "author": "Kludex"
       },
       {
         "number": 2999,
@@ -2113,19 +2126,6 @@
         "deletions": 1033,
         "reviewCount": 12,
         "author": "maxisbey"
-      },
-      {
-        "number": 3005,
-        "title": "Add the SEP-2663 Tasks extension (core)",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3005",
-        "createdAt": "2026-06-26T21:07:36Z",
-        "daysWaiting": 183,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3275,
-        "deletions": 74,
-        "reviewCount": 34,
-        "author": "Kludex"
       },
       {
         "number": 3013,
@@ -2171,7 +2171,7 @@
         "title": "Add the todos-server reference example",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3048",
         "createdAt": "2026-07-01T19:17:59Z",
-        "daysWaiting": 178,
+        "daysWaiting": 179,
         "labels": [],
         "isDraft": false,
         "additions": 923,
@@ -2184,7 +2184,7 @@
         "title": "fix: stop the standalone GET stream reconnecting forever on empty connections",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3087",
         "createdAt": "2026-07-10T19:27:20Z",
-        "daysWaiting": 169,
+        "daysWaiting": 170,
         "labels": [],
         "isDraft": true,
         "additions": 44,
@@ -2271,6 +2271,19 @@
         "author": "maxisbey"
       },
       {
+        "number": 3192,
+        "title": "Rebuild the streamable HTTP server transport around per-request dispatch",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3192",
+        "createdAt": "2026-07-27T20:18:12Z",
+        "daysWaiting": 153,
+        "labels": [],
+        "isDraft": false,
+        "additions": 2481,
+        "deletions": 1125,
+        "reviewCount": 7,
+        "author": "maxisbey"
+      },
+      {
         "number": 3204,
         "title": "Deprecate the legacy HTTP+SSE transport",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3204",
@@ -2281,19 +2294,6 @@
         "additions": 238,
         "deletions": 78,
         "reviewCount": 3,
-        "author": "maxisbey"
-      },
-      {
-        "number": 3192,
-        "title": "Rebuild the streamable HTTP server transport around per-request dispatch",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3192",
-        "createdAt": "2026-07-27T20:18:12Z",
-        "daysWaiting": 152,
-        "labels": [],
-        "isDraft": false,
-        "additions": 2481,
-        "deletions": 1125,
-        "reviewCount": 7,
         "author": "maxisbey"
       },
       {
@@ -2327,7 +2327,7 @@
         "title": "Let a token verifier gate the server without AuthSettings",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3292",
         "createdAt": "2026-08-11T21:27:27Z",
-        "daysWaiting": 137,
+        "daysWaiting": 138,
         "labels": [],
         "isDraft": false,
         "additions": 275,
@@ -2353,7 +2353,7 @@
         "title": "[v1.x] Preserve the exact OAuth resource indicator (backport #2925)",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3462",
         "createdAt": "2026-09-06T19:29:17Z",
-        "daysWaiting": 111,
+        "daysWaiting": 112,
         "labels": [],
         "isDraft": true,
         "additions": 74,
@@ -2544,6 +2544,19 @@
         "author": "Kludex"
       },
       {
+        "number": 3759,
+        "title": "Answer HEAD on the SSE endpoint with GET's headers instead of opening a stream",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3759",
+        "createdAt": "2026-10-24T20:32:22Z",
+        "daysWaiting": 64,
+        "labels": [],
+        "isDraft": false,
+        "additions": 83,
+        "deletions": 13,
+        "reviewCount": 18,
+        "author": "Kludex"
+      },
+      {
         "number": 3761,
         "title": "Treat an access token as expired at its expiry time",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3761",
@@ -2554,19 +2567,6 @@
         "additions": 28,
         "deletions": 2,
         "reviewCount": 8,
-        "author": "Kludex"
-      },
-      {
-        "number": 3759,
-        "title": "Answer HEAD on the SSE endpoint with GET's headers instead of opening a stream",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3759",
-        "createdAt": "2026-10-24T20:32:22Z",
-        "daysWaiting": 63,
-        "labels": [],
-        "isDraft": false,
-        "additions": 83,
-        "deletions": 13,
-        "reviewCount": 18,
         "author": "Kludex"
       },
       {
@@ -2596,6 +2596,19 @@
         "author": "Kludex"
       },
       {
+        "number": 4125,
+        "title": "Derive the token verifier from the provider in the low-level HTTP app",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/4125",
+        "createdAt": "2026-12-15T20:58:43Z",
+        "daysWaiting": 12,
+        "labels": [],
+        "isDraft": false,
+        "additions": 75,
+        "deletions": 19,
+        "reviewCount": 13,
+        "author": "maxisbey"
+      },
+      {
         "number": 4113,
         "title": "docs(ko): render seal/unseal as 암호화/복호화 in the Korean glossary",
         "url": "https://github.com/modelcontextprotocol/python-sdk/pull/4113",
@@ -2607,19 +2620,6 @@
         "deletions": 1,
         "reviewCount": 2,
         "author": "naturalflavo"
-      },
-      {
-        "number": 4125,
-        "title": "Derive the token verifier from the provider in the low-level HTTP app",
-        "url": "https://github.com/modelcontextprotocol/python-sdk/pull/4125",
-        "createdAt": "2026-12-15T20:58:43Z",
-        "daysWaiting": 11,
-        "labels": [],
-        "isDraft": false,
-        "additions": 75,
-        "deletions": 19,
-        "reviewCount": 13,
-        "author": "maxisbey"
       },
       {
         "number": 4214,
@@ -2714,10 +2714,10 @@
   },
   "contributors": {
     "total_known": 1349,
-    "active_30d": 122,
-    "first_time_30d": 112,
+    "active_30d": 121,
+    "first_time_30d": 111,
     "retention_rate_pct": 6.7,
-    "churned_30d": 83,
+    "churned_30d": 84,
     "commits_per_week_avg": 11.4,
     "commits_per_week_trend": [
       3,
@@ -2730,11 +2730,11 @@
       0,
       0,
       56,
-      57,
-      4
+      59,
+      2
     ],
     "active_maintainers_30d": 0,
-    "active_community_30d": 122,
+    "active_community_30d": 121,
     "allContributors": [
       "00200200",
       "0717376",
@@ -4113,7 +4113,6 @@
       "Kludex",
       "Koobi33",
       "Krshs90",
-      "LeonxLJX",
       "MannyJain",
       "MauroCE",
       "Oseiasdfarias",
@@ -4369,9 +4368,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 9411540,
-    "last_week": 104837044,
-    "last_month": 420604861,
-    "total": 3338917327
+    "daily": 11517785,
+    "last_week": 106943289,
+    "last_month": 422711106,
+    "total": 3341023572
   }
 }
